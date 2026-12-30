@@ -4,7 +4,7 @@ plugins {
 
 allprojects {
     group = "me.neznamy"
-    version = "6.2.1-SNAPSHOT"
+    version = "6.3.1-SNAPSHOT"
     description = "An all-in-one solution that works"
 
     ext.set("id", "tab")
@@ -31,20 +31,14 @@ val platformPaths = setOf(
     ":bukkit:v1_20_R1",
     ":bukkit:v1_20_R2",
     ":bukkit:v1_20_R3",
-    ":bukkit:v1_20_R4",
     ":bukkit:v1_21_R1",
-    ":bukkit:v1_21_R2",
-    ":bukkit:v1_21_R3",
-    ":bukkit:v1_21_R4",
-    ":bukkit:v1_21_R5",
-    ":bukkit:v1_21_R6",
     ":bukkit:v1_21_R7",
     ":bukkit:v26_1",
     ":bukkit:v26_2",
     ":bungeecord",
     ":velocity",
     ":fabric",
-    ":fand",
+    //":fand",
     ":neoforge"
 //    ":forge"
 )
